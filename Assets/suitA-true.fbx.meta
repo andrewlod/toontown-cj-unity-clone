@@ -1,0 +1,177 @@
+fileFormatVersion: 2
+guid: 9189b872d5952be4d8f8337bd8b4efc8
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: .0002
+    100002: .0009
+    100004: .0016
+    100006: .0023
+    100008: Armature
+    100010: ArmLBottom
+    100012: ArmLUp
+    100014: ArmRBottom
+    100016: ArmRUp
+    100018: BodyL
+    100020: BodyR
+    100022: HandL
+    100024: HandL_end
+    100026: HandR
+    100028: HandR_end
+    100030: LegL
+    100032: LegL_end
+    100034: LegR
+    100036: LegR_end
+    100038: PelvisL
+    100040: PelvisR
+    100042: SuitA
+    100044: //RootNode
+    100046: WristL
+    100048: WristR
+    400000: .0002
+    400002: .0009
+    400004: .0016
+    400006: .0023
+    400008: Armature
+    400010: ArmLBottom
+    400012: ArmLUp
+    400014: ArmRBottom
+    400016: ArmRUp
+    400018: BodyL
+    400020: BodyR
+    400022: HandL
+    400024: HandL_end
+    400026: HandR
+    400028: HandR_end
+    400030: LegL
+    400032: LegL_end
+    400034: LegR
+    400036: LegR_end
+    400038: PelvisL
+    400040: PelvisR
+    400042: SuitA
+    400044: //RootNode
+    400046: WristL
+    400048: WristR
+    4300000: SuitA
+    4300002: .0002
+    4300004: .0009
+    4300006: .0016
+    4300008: .0023
+    7400000: Armature|ArmatureAction
+    9500000: //RootNode
+    13700000: .0002
+    13700002: .0009
+    13700004: .0016
+    13700006: .0023
+    13700008: SuitA
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Armature|ArmatureAction
+      takeName: Armature|ArmatureAction
+      firstFrame: 0
+      lastFrame: 91
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.01
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
